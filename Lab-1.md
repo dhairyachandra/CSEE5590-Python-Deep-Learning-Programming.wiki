@@ -4,7 +4,7 @@
 * Dhairya Chandra (6)
 * Tanvi Jain (22)
 
-##OBJECTIVE:
+## OBJECTIVE:
 Our objective is to use some concepts of Python such as Dictionary, Lists, Tuples, OOPs concept, web scrapping etc to solve some of the problems. 
 Here are the list of Questions:
 1. Given a collection of integers that might contain duplicates, nums, return all possible subsets
