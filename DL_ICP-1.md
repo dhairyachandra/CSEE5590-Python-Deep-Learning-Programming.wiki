@@ -26,6 +26,7 @@ Encoding the categorical data <br>
 <br>
 `from sklearn.preprocessing import StandardScaler`<br>
 `sc = StandardScaler()`
+
 <br>
 
 ### CODE
