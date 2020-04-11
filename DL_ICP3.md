@@ -21,7 +21,7 @@ Added the embedding layer to the model. Accuracy increased by adding embedding l
 
 ## OUTPUT
 
-https://github.com/dhairyachandra/CSEE5590-Python-Deep-Learning-Programming/blob/master/DL_ICP3/Documentation/Task2/Screenshot%202020-04-10%20at%209.17.06%20PM.png
+![](https://github.com/dhairyachandra/CSEE5590-Python-Deep-Learning-Programming/blob/master/DL_ICP3/Documentation/Task2/Screenshot%202020-04-10%20at%209.17.06%20PM.png)
 
 # TASK 3
 
