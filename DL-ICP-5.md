@@ -40,8 +40,8 @@ Visualize Loss and Accuracy on the Tensorboard
 
 ## CODE
 
-https://github.com/dhairyachandra/CSEE5590-Python-Deep-Learning-Programming/blob/master/DL_ICP5/Documentation/B1.png
+![](https://github.com/dhairyachandra/CSEE5590-Python-Deep-Learning-Programming/blob/master/DL_ICP5/Documentation/B1.png)
 
 ## OUTPUT
 
-https://github.com/dhairyachandra/CSEE5590-Python-Deep-Learning-Programming/blob/master/DL_ICP5/Documentation/B.png
+![](https://github.com/dhairyachandra/CSEE5590-Python-Deep-Learning-Programming/blob/master/DL_ICP5/Documentation/B.png)
